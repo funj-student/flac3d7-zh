@@ -1,0 +1,655 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>FLAC3D 7.0 中英文译项审核表</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;margin:24px;color:#182b36}table{width:100%;border-collapse:collapse}td,th{vertical-align:top;text-align:left;padding:9px;border-bottom:1px solid #c9d4d9}td{white-space:pre-wrap;overflow-wrap:anywhere}td:nth-child(2){font:13px/1.6 monospace;max-width:220px}thead{position:sticky;top:0;background:#e8f2f3}input,select{font:inherit;margin:0 16px 12px 4px}@media print{label{display:none}thead{position:static}}</style>
+<h1>FLAC3D 7.0 中英文译项审核表</h1><p>按模块筛选或搜索原文、译文及上下文。空格、换行、助记符和 HTML 均按 TS 原文显示。修改请提交对应的 TS 条目。</p>
+<label>功能模块<select id="group"><option value="">全部</option><option>FISH</option><option>几何</option><option>列表输出</option><option>动画</option><option>启动</option><option>工程</option><option>拉伸</option><option>控制台</option><option>控制面板</option><option>显示属性</option><option>本构与模块配置</option><option>构块</option><option>模型</option><option>结果输出</option><option>绘图</option><option>编辑器</option><option>菜单 · Python</option><option>菜单 · 主菜单</option><option>菜单 · 工具</option><option>菜单 · 布局</option><option>菜单 · 帮助</option><option>菜单 · 文件与工程</option><option>菜单 · 窗格</option><option>菜单 · 编辑</option><option>选项</option><option>选项 · 导航</option><option>通用界面</option><option>邮件设置</option></select></label><label>搜索<input id="query" type="search"></label><output id="count"></output>
+<table><thead><tr><th>功能模块</th><th>控件上下文</th><th>英文原文</th><th>中文译文</th></tr></thead><tbody><tr><td>FISH</td><td>widget/itascaxd::FishTab/QCheckBox/text</td><td>&amp;Automatic creation of global symbols</td><td>自动创建全局符号(&amp;A)</td></tr>
+<tr><td>FISH</td><td>widget/itascaxd::FishTab/QCheckBox/text</td><td>&amp;Conversion of booleans to integers</td><td>将布尔值转换为整数(&amp;C)</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/QToolButton/text</td><td>Highlight Groups</td><td>高亮显示组</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/QToolButton/text</td><td>Validate</td><td>检查有效性</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Add a New Set</td><td>新建集合</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Create Polygon</td><td>创建多边形</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Delete Set</td><td>删除集合</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Hide</td><td>隐藏</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Import Geometric Data</td><td>导入几何数据</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Point-Edge Tool</td><td>点与边工具</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Select</td><td>选择</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Show All</td><td>全部显示</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPanePage/itascaxd::ItascaToolButton/text</td><td>Show Selection Only</td><td>仅显示选中对象</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPaneWidgieEditFrame/QLabel/text</td><td>Offset</td><td>偏移</td></tr>
+<tr><td>几何</td><td>widget/guigeompane::GuiGeomPaneWidgieEditFrame/QLabel/text</td><td>Position</td><td>位置</td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QCheckBox/text</td><td>&amp;Move lists to separate window</td><td>在独立窗口中显示列表(&amp;M)</td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QCheckBox/text</td><td>&amp;Pagination</td><td>分页(&amp;P)</td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QLabel/text</td><td>&amp;Background Color:</td><td>背景色：(&amp;B)</td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QLabel/text</td><td>&amp;Text Color:</td><td>文字颜色：(&amp;T)</td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QLabel/text</td><td>Default listing precision: </td><td>默认列表精度： </td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QLabel/text</td><td>Move list &amp;line minimum: </td><td>列表移至独立窗口的最小行数：(&amp;L) </td></tr>
+<tr><td>列表输出</td><td>widget/itascaxd::ListOptionsTab/QPushButton/text</td><td>Change &amp;Font</td><td>更改字体(&amp;F)</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td> Index</td><td> 索引</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td> Name</td><td> 名称</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>&amp;Bitmap Type:</td><td>位图类型：(&amp;B)</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>&amp;Image Size:</td><td>图像尺寸：(&amp;I)</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>&amp;Movie Interval:</td><td>动画帧间隔：(&amp;M)</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>&amp;Prefix:</td><td>前缀：(&amp;P)</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>On</td><td>启用</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>Plots:</td><td>绘图：</td></tr>
+<tr><td>动画</td><td>widget/itasca3d::MovieOptionsTab/QLabel/text</td><td>The Movie option will generate bitmap movie frames during cycling, at the specified step interval, from each of the selected plots.</td><td>启用动画后，程序将在循环计算期间按指定步间隔为选中的绘图生成位图帧。</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;Details...&lt;/a&gt;</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;详细信息…&lt;/a&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;Last Revisions...&lt;/a&gt;</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;最近版本变更…&lt;/a&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;Start Here...&lt;/a&gt;</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;从这里开始…&lt;/a&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;Use The Technical Support Dialog...&lt;/a&gt;</td><td>&lt;a href=&quot;http://any_text_can_go_here.com/&quot;&gt;打开技术支持对话框…&lt;/a&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;b&gt;&lt;big&gt;Have a problem?&lt;/b&gt;&lt;/big&gt;</td><td>&lt;b&gt;&lt;big&gt;遇到问题？&lt;/b&gt;&lt;/big&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;b&gt;&lt;big&gt;New to FLAC3D?&lt;/b&gt;&lt;/big&gt;</td><td>&lt;b&gt;&lt;big&gt;初次使用 FLAC3D？&lt;/b&gt;&lt;/big&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;b&gt;&lt;big&gt;See the changes made to revision 126.&lt;/b&gt;&lt;/big&gt;</td><td>&lt;b&gt;&lt;big&gt;查看修订版 126 的变更。&lt;/b&gt;&lt;/big&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>&lt;b&gt;&lt;big&gt;Update 161 to FLAC3D is available.&lt;/b&gt;&lt;/big&gt;</td><td>&lt;b&gt;&lt;big&gt;FLAC3D 修订版 161 可供更新。&lt;/b&gt;&lt;/big&gt;</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>Action:</td><td>操作：</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>Do not show again</td><td>不再显示</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>Notifications:</td><td>通知：</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>Recent Projects:  </td><td>最近使用的工程：  </td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QLabel/text</td><td>See also Tools/Options/Startup.</td><td>另见“工具 → 选项 → 启动”。</td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QPushButton/text</td><td>    No Project    </td><td>    无工程    </td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QPushButton/text</td><td>   New Project ...  </td><td>   新建工程…  </td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QPushButton/text</td><td>  Open Project ...  </td><td>  打开工程…  </td></tr>
+<tr><td>启动</td><td>widget/itasca3d::StartupDlg/QPushButton/text</td><td>  Recent Project  </td><td>  最近使用的工程  </td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Constitutive Models</td><td>本构模型</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Contact Models</td><td>接触模型</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Joint Models</td><td>节理模型</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Last Revisions</td><td>最近版本变更</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Modules</td><td>模块</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>New to FLAC3D</td><td>FLAC3D 入门</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Plot Items</td><td>绘图项</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Splash Screen</td><td>启动画面</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Support Dialog</td><td>技术支持对话框</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QCheckBox/text</td><td>Update Available</td><td>可用更新</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QGroupBox/title</td><td>Plugins to Autoload</td><td>启动时加载的插件</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QGroupBox/title</td><td>Program</td><td>程序</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QGroupBox/title</td><td>Suppressed Notifications</td><td>已关闭的通知</td></tr>
+<tr><td>启动</td><td>widget/itascaxd::FullStartupOptionsTab/QLabel/text</td><td>OpenGL Mode:</td><td>OpenGL 模式：</td></tr>
+<tr><td>工程</td><td>widget/itasca3d::ProjectPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ControlSetX2DView/QLabel/text</td><td>Max Target</td><td>目标上限</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ControlSetX2DView/QLabel/text</td><td>Min Target</td><td>目标下限</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ControlSetX2DView/QToolButton/toolTip</td><td>Reset View (CTRL+R)</td><td>重置视图（CTRL+R）</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ControlSetX2DView/QToolButton/toolTip</td><td>Zoom to Selection (CTRL+ALT+L)</td><td>缩放至选中对象（CTRL+ALT+L）</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderOptionsTab/QLabel/text</td><td>&amp;Default edge type: </td><td>默认边类型：(&amp;D) </td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderOptionsTab/QLabel/text</td><td>&amp;Increment for snap-to-angle: </td><td>角度捕捉增量：(&amp;I) </td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderOptionsTab/QLabel/text</td><td>Point-edge mode: </td><td>点与边的绘制模式： </td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderOptionsTab/QLabel/text</td><td>degrees</td><td>度</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderOptionsTab/QRadioButton/text</td><td>&amp;Polyline: click - move - click - move - click ... right-click exits</td><td>折线：单击、移动并再次单击以连续绘制，右键结束(&amp;P)</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderOptionsTab/QRadioButton/text</td><td>&amp;Segment: click - move - click completes a line</td><td>线段：单击起点，移动后再次单击以完成线段(&amp;S)</td></tr>
+<tr><td>拉伸</td><td>widget/extruder::ExtruderPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/itascaxd::ItascaToolButton/text</td><td>Call (CTRL+ALT+C)</td><td>调用 (CTRL+ALT+C)</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/itascaxd::ItascaToolButton/text</td><td>Console Options</td><td>控制台选项</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/itascaxd::ItascaToolButton/text</td><td>Contextual Help</td><td>上下文帮助</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/itascaxd::ItascaToolButton/text</td><td>Restore (CTRL+ALT+R)</td><td>恢复 (CTRL+ALT+R)</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/itascaxd::ItascaToolButton/text</td><td>Save (CTRL+S)</td><td>保存 (CTRL+S)</td></tr>
+<tr><td>控制台</td><td>widget/itasca3d::TerminalPage/itascaxd::ItascaToolButton/text</td><td>Save As (CTRL+ALT+S)</td><td>另存为 (CTRL+ALT+S)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::EmbeddedCycleOutput/QLabel/text</td><td>Limit:</td><td>限值：</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QCheckBox/text</td><td>Information messages</td><td>信息消息</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QCheckBox/text</td><td>Raise Dialog on Error</td><td>出错时弹出对话框</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QCheckBox/text</td><td>Raise Dialog on Warning</td><td>警告时弹出对话框</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QCheckBox/text</td><td>Warning messages</td><td>警告消息</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>&amp;Background:</td><td>背景：(&amp;B)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>&amp;Error:</td><td>错误：(&amp;E)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>&amp;Information:</td><td>信息：(&amp;I)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>&amp;Normal:</td><td>常规输出：(&amp;N)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>&amp;Rows:</td><td>行数：(&amp;R)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>&amp;Warning:</td><td>警告：(&amp;W)</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>Sample Output:</td><td>输出示例：</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QLabel/text</td><td>Warning Level:</td><td>警告级别：</td></tr>
+<tr><td>控制台</td><td>widget/itascaxd::TerminalOptionsTab/QPushButton/text</td><td>Select &amp;Font</td><td>选择字体(&amp;F)</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetItemList/QLabel/text</td><td>Attributes</td><td>显示属性</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetShift/QToolButton/toolTip</td><td>Reset View (CTRL-R)</td><td>重置视图（CTRL-R）</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetShift/QToolButton/toolTip</td><td>Zoom to Selection (CTRL+ALT+L)</td><td>缩放至选中对象（CTRL+ALT+L）</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QCheckBox/text</td><td>Perspective</td><td>透视</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Center</td><td>中心</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Clip</td><td>裁剪</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Eye</td><td>视点</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Modes</td><td>模式</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Rotation</td><td>旋转角</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Scale</td><td>比例</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QLabel/text</td><td>Sync To</td><td>同步至</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Apply a standard view</td><td>应用标准视图</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Copy the settings</td><td>复制设置</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Delete the view settings by name</td><td>按名称删除视图设置</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Help</td><td>帮助</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Lock or unlock the view</td><td>锁定或解锁视图</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Paste settings</td><td>粘贴设置</td></tr>
+<tr><td>控制面板</td><td>widget/itasca3d::ControlSetViewStats/QToolButton/toolTip</td><td>Save the current view settings by name</td><td>按名称保存当前视图设置</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>  Angle: </td><td>  角度： </td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td> Include shared edges</td><td> 包含共用边</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td> degrees</td><td> 度</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Active</td><td>启用</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Align X</td><td>沿 X 对齐</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Align Y</td><td>沿 Y 对齐</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Align Z</td><td>沿 Z 对齐</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Auto Export</td><td>自动导出</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Auto Update</td><td>自动更新</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Background</td><td>背景</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Clock</td><td>时钟</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Color</td><td>颜色</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Current Set</td><td>当前集合</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Cycle</td><td>循环步</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>DXF Warning</td><td>DXF 警告</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>DXF...</td><td>DXF…</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Depth</td><td>深度</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Drape</td><td>投影贴合</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Edge Ctrl Pts</td><td>边控制点</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Edge Type</td><td>边类型</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Edges</td><td>边</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Export</td><td>导出</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Extr. Axis</td><td>拉伸轴</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Extr. Origin</td><td>拉伸原点</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Extrude</td><td>拉伸</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Face Ctrl Pts</td><td>面控制点</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Factor</td><td>系数</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Fill</td><td>填充</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Fill Trans.</td><td>填充透明度</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Fractures</td><td>裂隙</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Geometry</td><td>几何</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Group</td><td>组</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Histories</td><td>历史记录</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Inactive Set</td><td>非活动集合</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Index</td><td>索引</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Interval</td><td>间隔</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Job Title</td><td>任务名称</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Legend</td><td>图例</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Length</td><td>长度</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Lighting</td><td>光照</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Line Weight</td><td>线宽</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Lock</td><td>锁定</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Map 3D &gt; 2D</td><td>三维到二维映射</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Max Labels</td><td>最大标签数</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Movie</td><td>动画</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Name</td><td>名称</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Nodes</td><td>节点</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Normal</td><td>法向</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Offset</td><td>偏移</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Orientation</td><td>方向</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Origin</td><td>原点</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Out. Trans.</td><td>轮廓透明度</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Outline</td><td>轮廓</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Picking</td><td>拾取</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Plot Title</td><td>绘图标题</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Point Size</td><td>点大小</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Polygons</td><td>多边形</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Position</td><td>位置</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Prefix</td><td>前缀</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Print Size</td><td>打印尺寸</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Ratio</td><td>比率</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Ref. Point</td><td>参考点</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Reflect</td><td>镜像</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Resize</td><td>调整大小</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Rotate</td><td>旋转</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Rotation</td><td>旋转角</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Scale</td><td>比例</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Selection</td><td>选择</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Sketch Mode</td><td>草图模式</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Slot</td><td>槽位</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Step</td><td>步</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Structures</td><td>结构单元</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Tables</td><td>表</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Target</td><td>目标</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Time</td><td>时间</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Traces</td><td>轨迹</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Transparency</td><td>透明度</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Transparent</td><td>透明</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Type</td><td>类型</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Uniform X</td><td>X 向均匀</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Uniform Y</td><td>Y 向均匀</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Update Interval</td><td>更新间隔</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Wireframe</td><td>线框</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>X Vector</td><td>X 向量</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Y Vector</td><td>Y 向量</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Zone Mult.</td><td>单元划分倍数</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QLabel/text</td><td>Zones</td><td>单元</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QRadioButton/text</td><td>Deep</td><td>深层</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QRadioButton/text</td><td>Surface  </td><td>表面  </td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QToolButton/toolTip</td><td>Copy the axis from the selected edge</td><td>从选中的边复制轴线</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QToolButton/toolTip</td><td>Moves the handle control back to its default location</td><td>将操作手柄移回默认位置</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QToolButton/toolTip</td><td>Reset the values to 1</td><td>将数值重置为 1</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::AttributeWidget/QToolButton/toolTip</td><td>Resize on each axis</td><td>沿各轴调整大小</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::GeomSetAttributeWidget/QLabel/text</td><td>Sets</td><td>集合</td></tr>
+<tr><td>显示属性</td><td>widget/itasca3d::GeomSetAttributeWidget/QToolButton/toolTip</td><td>Delete selected set(s)</td><td>删除选中的集合</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>&amp;Creep</td><td>蠕变(&amp;C)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>&amp;Dynamic</td><td>动力分析(&amp;D)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>&amp;Energy Tracking</td><td>能量跟踪(&amp;E)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>&amp;Finite Element Blocks</td><td>有限元块体(&amp;F)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>&amp;Groundwater Flow</td><td>地下水渗流(&amp;G)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>&amp;Thermal</td><td>热分析(&amp;T)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>C++ &amp;User Defined Models</td><td>C++ 用户自定义本构模型(&amp;U)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QCheckBox/text</td><td>High &amp;Order Elements</td><td>高阶单元(&amp;O)</td></tr>
+<tr><td>本构与模块配置</td><td>widget/block::ConfigureTab/QLabel/text</td><td>Main Array &amp;Size</td><td>主数组大小(&amp;S)</td></tr>
+<tr><td>构块</td><td>widget/guibody::BuildingBlocksPaneTab/QCheckBox/text</td><td>Ask whether to split geometry when importing</td><td>导入时询问是否分割几何</td></tr>
+<tr><td>构块</td><td>widget/guibody::BuildingBlocksPaneTab/QCheckBox/text</td><td>Show a message when bad blocks are created</td><td>生成劣质块体时显示消息</td></tr>
+<tr><td>构块</td><td>widget/guibody::BuildingBlocksPaneTab/QCheckBox/text</td><td>Show a warning before creating a bad block</td><td>生成劣质块体前显示警告</td></tr>
+<tr><td>构块</td><td>widget/guibody::ControlSetView/QLabel/text</td><td>Items in View</td><td>视图中的对象</td></tr>
+<tr><td>构块</td><td>widget/guibody::ControlSetView/QLabel/text</td><td>Properties</td><td>属性</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/QToolButton/text</td><td>Add Blocks</td><td>添加构块</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/QToolButton/text</td><td>Highlight Groups</td><td>高亮显示组</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/QToolButton/text</td><td>Import Blocks</td><td>导入构块</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/QToolButton/text</td><td>Split Blocks</td><td>分割构块</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/QToolButton/text</td><td>Validate</td><td>检查有效性</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Add Edge Control Points	C</td><td>添加边控制点	C</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Add Layer</td><td>添加构块层</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Add a New Set</td><td>新建集合</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Autozone</td><td>自动划分网格</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Delete Set</td><td>删除集合</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Generate From Geometry</td><td>根据几何生成</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Generate Zones</td><td>生成单元</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Hide Blocks</td><td>隐藏构块</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Import Geometric Data</td><td>导入几何数据</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Select</td><td>选择</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Show All Blocks</td><td>显示全部构块</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Show Bad Blocks</td><td>显示劣质构块</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyPage/itascaxd::ItascaToolButton/text</td><td>Show Selection Only</td><td>仅显示选中对象</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyWidgieEditFrame/QLabel/text</td><td>Offset</td><td>偏移</td></tr>
+<tr><td>构块</td><td>widget/guibody::GuiBodyWidgieEditFrame/QLabel/text</td><td>Position</td><td>位置</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ControlSetModelObjects/QLabel/text</td><td>Attributes</td><td>显示属性</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ControlSetModelObjects/QToolButton/toolTip</td><td>Help</td><td>帮助</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Assign Groups Automatically</td><td>自动分组</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Center</td><td>中心</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Disambiguate to Select or Hide</td><td>区分重叠对象后选择或隐藏</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Hide by Color</td><td>按颜色隐藏</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Hide the Selection</td><td>隐藏所选对象</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Measure Distance</td><td>测量距离</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Query</td><td>查询</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Select by Color</td><td>按颜色选择</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Show All</td><td>全部显示</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ItascaModelPage/itascaxd::ItascaToolButton/text</td><td>Show Selection Only</td><td>仅显示选中对象</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelFilterPropertiesDlg/QPushButton/text</td><td>  &amp;Trim Selection  </td><td>  裁剪选择(&amp;T)  </td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelFilterPropertiesDlg/QPushButton/text</td><td>&amp;Hide</td><td>隐藏(&amp;H)</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelFilterPropertiesDlg/QPushButton/text</td><td>&amp;Select</td><td>选择(&amp;S)</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/itascaxd::ItascaToolButton/text</td><td>Copy</td><td>复制</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/itascaxd::ItascaToolButton/text</td><td>Copy as Data File</td><td>复制为数据文件</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/itascaxd::ItascaToolButton/text</td><td>Save to file as Data File</td><td>保存为数据文件</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/itascaxd::ItascaToolButton/text</td><td>Save to file as Record</td><td>保存为记录文件</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/itascaxd::ItascaToolButton/text</td><td>Select All</td><td>全选</td></tr>
+<tr><td>模型</td><td>widget/itasca3d::ModelStatePage/itascaxd::ItascaToolButton/text</td><td>Select Remainder</td><td>选择其余对象</td></tr>
+<tr><td>模型</td><td>widget/itascaxd::ModelPaneTab/QCheckBox/text</td><td>Disambiguate</td><td>消除歧义</td></tr>
+<tr><td>模型</td><td>widget/itascaxd::ModelPaneTab/QCheckBox/text</td><td>Geometric-based selection</td><td>按几何选择</td></tr>
+<tr><td>模型</td><td>widget/itascaxd::ModelPaneTab/QCheckBox/text</td><td>Hide</td><td>隐藏</td></tr>
+<tr><td>模型</td><td>widget/itascaxd::ModelPaneTab/QCheckBox/text</td><td>Modifier keys change the mouse cursor</td><td>按修饰键时改变鼠标指针</td></tr>
+<tr><td>模型</td><td>widget/itascaxd::ModelPaneTab/QLabel/text</td><td>Show tool buttons:</td><td>显示工具按钮：</td></tr>
+<tr><td>结果输出</td><td>widget/itascaxd::ResultsOptionsTab/QLabel/text</td><td>Result files store a user-selected subset of values from the current model state. They cannot be used to restart a model and continue, though they become the current model state when imported. These files may be exported automatically during cycling using a variety of interval criteria. They may also be used to generate images for post-processing and movies. See Tools/Generate Movie Frames.</td><td>结果文件保存当前模型状态中由用户选定的一部分数值。导入后这些数值成为当前状态，但无法据此恢复并继续计算。循环期间可以按多种间隔条件自动导出结果文件，也可用于生成后处理图像及动画。详见“工具 → 生成动画帧”。</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/QToolButton/text</td><td>Export ...</td><td>导出…</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Center</td><td>中心</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Define Plane</td><td>定义平面</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Duplicate plot</td><td>复制绘图</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Manipulate</td><td>操控视图</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Measure Distance</td><td>测量距离</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>New Plot</td><td>新建绘图</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Print Plot</td><td>打印绘图</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Query</td><td>查询</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Regenerate Plot</td><td>重新生成绘图</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Save Plot</td><td>保存绘图</td></tr>
+<tr><td>绘图</td><td>widget/itasca3d::PlotPage/itascaxd::ItascaToolButton/text</td><td>Show Global View Settings</td><td>显示全局视图设置</td></tr>
+<tr><td>绘图</td><td>widget/itascaxd::DisplayOptionsTab/QLabel/text</td><td>Default Plot Settings</td><td>默认绘图设置</td></tr>
+<tr><td>绘图</td><td>widget/itascaxd::DisplayOptionsTab/QLabel/text</td><td>Global Plot Settings</td><td>全局绘图设置</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Bold</td><td>粗体</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Cut or copy line at cursor</td><td>剪切或复制光标所在行</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Enable code folding for data files</td><td>启用数据文件代码折叠</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Enable word wrapping</td><td>启用自动换行</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Italic</td><td>斜体</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Show indentation guides</td><td>显示缩进参考线</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Show inline help button</td><td>显示行内帮助按钮</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Show line numbers</td><td>显示行号</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Show syntax highlighting for data files</td><td>启用数据文件语法高亮</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QCheckBox/text</td><td>Underline</td><td>下划线</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>  Background:</td><td>  背景：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>  Error Indicator: </td><td>  错误指示： </td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>  Python Background:</td><td>  Python 背景：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>  Size :</td><td>  大小：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Default Background:</td><td>默认背景：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Font:</td><td>字体：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Foreground:</td><td>前景色：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Menu Command:</td><td>菜单命令：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Shortcut Key: </td><td>快捷键： </td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Syntax Type: </td><td>语法类型： </td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QLabel/text</td><td>Tab size:</td><td>制表符宽度：</td></tr>
+<tr><td>编辑器</td><td>widget/itascaxd::EditorOptionsTab/QPushButton/text</td><td>Edit new-file header</td><td>编辑新文件头</td></tr>
+<tr><td>菜单 · Python</td><td>menu/&amp;Python</td><td>IPython Console</td><td>IPython 控制台</td></tr>
+<tr><td>菜单 · Python</td><td>menu/&amp;Python</td><td>Python Help</td><td>Python 帮助</td></tr>
+<tr><td>菜单 · Python</td><td>menu/&amp;Python</td><td>Reset Namespace</td><td>重置命名空间</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Documents</td><td>文档(&amp;D)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Edit</td><td>编辑(&amp;E)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;File</td><td>文件(&amp;F)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Help</td><td>帮助(&amp;H)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Layout</td><td>布局(&amp;L)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Panes</td><td>窗格(&amp;P)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Python</td><td>Python(&amp;P)</td></tr>
+<tr><td>菜单 · 主菜单</td><td>menu</td><td>&amp;Tools</td><td>工具(&amp;T)</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>&amp;Bundle</td><td>工程打包(&amp;B)</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>&amp;Generate Movie Frames...</td><td>生成动画帧…(&amp;G)</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>&amp;Options...</td><td>选项…(&amp;O)</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>Check Modifications ...</td><td>检查更改…</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>Disable Tooltips</td><td>禁用工具提示</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>Dynamic Input Wizard...</td><td>动力输入向导…</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools</td><td>Plugins...</td><td>插件…</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools/&amp;Bundle</td><td>&amp;Pack...</td><td>打包…(&amp;P)</td></tr>
+<tr><td>菜单 · 工具</td><td>menu/&amp;Tools/&amp;Bundle</td><td>&amp;Unpack...</td><td>解包…(&amp;U)</td></tr>
+<tr><td>菜单 · 布局</td><td>menu/&amp;Layout</td><td>&amp;Restore Layout...</td><td>恢复布局…(&amp;R)</td></tr>
+<tr><td>菜单 · 布局</td><td>menu/&amp;Layout</td><td>&amp;Save Layout...</td><td>保存布局…(&amp;S)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help</td><td>&amp;About</td><td>关于(&amp;A)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help</td><td>&amp;Examples...</td><td>示例…(&amp;E)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help</td><td>&amp;Help and Documentation</td><td>帮助和文档(&amp;H)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help</td><td>&amp;License Location...</td><td>许可证位置…(&amp;L)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help</td><td>Contextual Help</td><td>上下文帮助</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help</td><td>Request Technical Support...</td><td>请求技术支持…</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help/&amp;About</td><td>&amp;About flac3d700</td><td>关于 FLAC3D 7.0(&amp;A)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help/&amp;About</td><td>About &amp;Itasca</td><td>关于 Itasca(&amp;I)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help/&amp;About</td><td>About &amp;Qt</td><td>关于 Qt(&amp;Q)</td></tr>
+<tr><td>菜单 · 帮助</td><td>menu/&amp;Help/&amp;About</td><td>About 7-&amp;Zip</td><td>关于 7-Zip(&amp;Z)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>&amp;Grid</td><td>网格(&amp;G)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>&amp;New Project...</td><td>新建工程…(&amp;N)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>&amp;Open...</td><td>打开…(&amp;O)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>&amp;Quit</td><td>退出(&amp;Q)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>&amp;Recent Projects</td><td>最近使用的工程(&amp;R)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>&amp;Save Project</td><td>保存工程(&amp;S)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>Clos&amp;e Project</td><td>关闭工程(&amp;E)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>New &amp;Data File...</td><td>新建数据文件…(&amp;D)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>New &amp;Plot...</td><td>新建绘图…(&amp;P)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>Save All &amp;Items...</td><td>保存全部工程项…(&amp;I)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File</td><td>Save Project &amp;As...</td><td>工程另存为…(&amp;A)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/&amp;Grid</td><td>Export to FLAC3D ...</td><td>导出 FLAC3D 网格…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/&amp;Grid</td><td>Import from ABAQUS ...</td><td>导入 ABAQUS 网格…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/&amp;Grid</td><td>Import from ANSYS ...</td><td>导入 ANSYS 网格…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/&amp;Grid</td><td>Import from FLAC3D ...</td><td>导入 FLAC3D 网格…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item</td><td>&amp;Close</td><td>关闭(&amp;C)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item</td><td>&amp;Export</td><td>导出(&amp;E)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item</td><td>&amp;Print...</td><td>打印…(&amp;P)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item</td><td>&amp;Rename...</td><td>重命名…(&amp;R)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item</td><td>&amp;Save</td><td>保存(&amp;S)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item</td><td>Sa&amp;ve As...</td><td>另存为…(&amp;V)</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>Bitmap Autoname</td><td>自动命名位图</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>Bitmap to clipboard</td><td>将位图复制到剪贴板</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>Bitmap...</td><td>位图…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>CSV File...</td><td>CSV 文件…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>DXF File...</td><td>DXF 文件…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>Data File...</td><td>数据文件…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>PDF File...</td><td>PDF 文件…</td></tr>
+<tr><td>菜单 · 文件与工程</td><td>menu/&amp;File/Item/&amp;Export</td><td>SVG File...</td><td>SVG 文件…</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;1 Console</td><td>&amp;1 控制台</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;2 Project</td><td>&amp;2 工程</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;3 State Record</td><td>&amp;3 状态记录</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;4 Extrusion</td><td>&amp;4 拉伸</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;5 Building Blocks</td><td>&amp;5 构块</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;6 Model</td><td>&amp;6 模型</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;7 Geometry</td><td>&amp;7 几何</td></tr>
+<tr><td>菜单 · 窗格</td><td>menu/&amp;Panes</td><td>&amp;8 IPython Console  </td><td>&amp;8 IPython 控制台  </td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Block Comment</td><td>注释选中行(&amp;B)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Copy</td><td>复制(&amp;C)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Find...</td><td>查找…(&amp;F)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Go to Line...</td><td>转到行…(&amp;G)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Information...</td><td>信息…(&amp;I)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Paste</td><td>粘贴(&amp;P)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Redo</td><td>重做(&amp;R)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>&amp;Undo</td><td>撤销(&amp;U)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Auto-for&amp;mat File</td><td>自动排版文件(&amp;M)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Block &amp;Uncomment</td><td>取消选中行注释(&amp;U)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Cop&amp;y Information</td><td>复制信息(&amp;Y)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Cu&amp;t</td><td>剪切(&amp;T)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>FLAC3D Command Conversion...</td><td>FLAC3D 命令转换…</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Find &amp;Next</td><td>查找下一处(&amp;N)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Find &amp;Selection</td><td>查找所选文本(&amp;S)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Go to T&amp;oken...</td><td>转到标记…(&amp;O)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>R&amp;eplace...</td><td>替换…(&amp;E)</td></tr>
+<tr><td>菜单 · 编辑</td><td>menu/&amp;Edit</td><td>Select &amp;All</td><td>全选(&amp;A)</td></tr>
+<tr><td>选项</td><td>widget/itasca3d::OptionsDialog/QPushButton/text</td><td>&amp;Apply</td><td>应用(&amp;A)</td></tr>
+<tr><td>选项</td><td>widget/itasca3d::OptionsDialog/QPushButton/text</td><td>Cancel</td><td>取消</td></tr>
+<tr><td>选项</td><td>widget/itasca3d::OptionsDialog/QPushButton/text</td><td>OK</td><td>确定</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::DebugTab/QCheckBox/text</td><td>&amp;Log events</td><td>记录事件(&amp;L)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::DebugTab/QLabel/text</td><td>Floating Point Status Handling: </td><td>浮点状态处理： </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>&amp;Destroy button on left in title bar</td><td>将关闭按钮置于标题栏左侧(&amp;D)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>&amp;Echo input</td><td>回显输入(&amp;E)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>&amp;Log output</td><td>记录输出(&amp;L)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>C&amp;ompress new save files and result files</td><td>压缩新建的保存文件和结果文件(&amp;O)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>Dete&amp;rministic by default</td><td>默认采用确定性计算(&amp;R)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>Save loaded plu&amp;gins in project</td><td>在工程中保存已加载的插件(&amp;G)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>Save the model during cycling, after every </td><td>循环期间定期保存模型，每隔 </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>Save the project periodically, after every</td><td>定期保存工程，每隔</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>Show help in default web browser</td><td>在默认浏览器中打开帮助</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QCheckBox/text</td><td>Use &amp;system title colors</td><td>使用系统标题栏颜色(&amp;S)</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>	Save to directory:</td><td>	保存到目录：</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td> minutes</td><td> 分钟</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>&amp;Customer title: </td><td>客户名称：(&amp;C) </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>&amp;History step interval: </td><td>历史记录步间隔：(&amp;H) </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>&amp;Job title: </td><td>任务名称：(&amp;J) </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>&amp;Undo warning limit (seconds): </td><td>撤销警告时间阈值（秒）：(&amp;U) </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>Active &amp;title bar colors : </td><td>活动标题栏颜色：(&amp;T) </td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>Model</td><td>模型</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>Program</td><td>程序</td></tr>
+<tr><td>选项</td><td>widget/itascaxd::GeneralTab/QLabel/text</td><td>Trace step inter&amp;val: </td><td>轨迹记录步间隔：(&amp;V) </td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Building Blocks</td><td>构块</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Configuration</td><td>配置</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Console</td><td>控制台</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Debug</td><td>调试</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Editor</td><td>编辑器</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Email</td><td>电子邮件</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Extrusion</td><td>拉伸</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Fish</td><td>FISH</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>General</td><td>常规</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Listings</td><td>列表输出</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Model Pane</td><td>模型窗格</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Movie</td><td>动画</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Plots</td><td>绘图</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Results</td><td>结果</td></tr>
+<tr><td>选项 · 导航</td><td>options/pages</td><td>Startup</td><td>启动</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QLabel/text</td><td>View Tolerance: </td><td>视图容差： </td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QToolButton/text</td><td>Object</td><td>对象</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QToolButton/text</td><td>Persp</td><td>透视</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QToolButton/text</td><td>Surf</td><td>表面</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QToolButton/toolTip</td><td>Click (or press &#x27;P&#x27;) to switch between perspective and parallel rendering</td><td>单击或按 P 切换透视投影与平行投影</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QToolButton/toolTip</td><td>Click (or press &#x27;S&#x27;) to switch between surface and deep marquee selection</td><td>单击或按 S 切换表面框选与深层框选</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/QToolButton/toolTip</td><td>Hold down the Alt key for first-person mousewheel navigation</td><td>按住 Alt，用滚轮以第一人称视角导航</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/itasca3d::OptionsDialog/windowTitle</td><td>Options</td><td>选项</td></tr>
+<tr><td>通用界面</td><td>widget/flac::MainWindowFLAC/itasca3d::StartupDlg/windowTitle</td><td>FLAC3D 7.00.126 : Startup</td><td>FLAC3D 7.00.126 · 启动</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::DefaultPage/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::DefaultPage/itascaxd::ItascaToolButton/text</td><td>IPython Console Options</td><td>IPython 控制台选项</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::Disambiguator/QPushButton/text</td><td>Cancel</td><td>取消</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::Disambiguator/QPushButton/text</td><td>Hide</td><td>隐藏</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::Disambiguator/QPushButton/text</td><td>Select</td><td>选择</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Color Labels</td><td>颜色标签</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>FISH Global Symbols</td><td>FISH 全局符号</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Geometry Sets</td><td>几何集</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Information</td><td>信息</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Object Properties</td><td>对象属性</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Objects</td><td>对象</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Plot Item List</td><td>绘图项列表</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>Range</td><td>范围</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>View</td><td>视图</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>View Shift</td><td>视图平移</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QLabel/text</td><td>View Stats</td><td>视图参数</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/QToolButton/toolTip</td><td>Close controls</td><td>关闭控制项</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::PullDownCaption/itasca3d::UpDownButton/toolTip</td><td>Hide or show controls</td><td>隐藏或显示控制项</td></tr>
+<tr><td>通用界面</td><td>widget/itasca3d::ToolGroupWidget/QToolButton/toolTip</td><td>Assign a group to the selection...
+(Shift+O to execute the default action; Alt+O to show the menu)</td><td>为选中对象指定组…
+（Shift+O 执行默认操作，Alt+O 显示菜单）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Clockwise</td><td>顺时针</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Closer</td><td>拉近</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Closer, CTRL: Move Forward</td><td>拉近，按 CTRL 向前移动</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Counter Clockwise</td><td>逆时针</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Farther</td><td>拉远</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Farther, CTRL: Move Back</td><td>拉远，按 CTRL 向后移动</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Down</td><td>向下平移</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Down, CTRL: Rotate Down</td><td>向下平移，按 CTRL 向下旋转</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Left</td><td>向左平移</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Left, CTRL: Rotate Left</td><td>向左平移，按 CTRL 向左旋转</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Right</td><td>向右平移</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Right, CTRL: Rotate Right</td><td>向右平移，按 CTRL 向右旋转</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Up</td><td>向上平移</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ComboThumb/itascaxd::ToolButton/toolTip</td><td>Translate Up, CTRL: Rotate Up</td><td>向上平移，按 CTRL 向上旋转</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::InfoWidget/QLabel/text</td><td>No Match Found</td><td>未找到匹配项</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaSplitter/QLabel/text</td><td>Input Files</td><td>输入文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaSplitter/QLabel/text</td><td>State Record</td><td>状态记录</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaSplitter/QLabel/text</td><td>Unrepeatable</td><td>不可重复</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Add Blocks</td><td>添加构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Add Edge Control Points	C</td><td>添加边控制点	C</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Add Layer</td><td>添加构块层</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Add a New Set</td><td>新建集合</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Assign Groups Automatically</td><td>自动分组</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Autozone</td><td>自动划分网格</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Call (CTRL+ALT+C)</td><td>调用 (CTRL+ALT+C)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Center</td><td>中心</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Console Options</td><td>控制台选项</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Contextual Help</td><td>上下文帮助</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Control Panel</td><td>控制面板</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Copy</td><td>复制</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Copy as Data File</td><td>复制为数据文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Create Polygon</td><td>创建多边形</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Delete Set</td><td>删除集合</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Disambiguate to Select or Hide</td><td>区分重叠对象后选择或隐藏</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Execute</td><td>执行</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Generate From Geometry</td><td>根据几何生成</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Generate Zones</td><td>生成单元</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Hide</td><td>隐藏</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Hide Blocks</td><td>隐藏构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Hide by Color</td><td>按颜色隐藏</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Hide the Selection</td><td>隐藏所选对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Highlight Groups</td><td>高亮显示组</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Import Blocks</td><td>导入构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Import Geometric Data</td><td>导入几何数据</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Measure Distance</td><td>测量距离</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Point-Edge Tool</td><td>点与边工具</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Query</td><td>查询</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Restore (CTRL+ALT+R)</td><td>恢复 (CTRL+ALT+R)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Save (CTRL+S)</td><td>保存 (CTRL+S)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Save As (CTRL+ALT+S)</td><td>另存为 (CTRL+ALT+S)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Save to file as Data File</td><td>保存为数据文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Save to file as Record</td><td>保存为记录文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Select</td><td>选择</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Select All</td><td>全选</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Select Remainder</td><td>选择其余对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Select by Color</td><td>按颜色选择</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Show All</td><td>全部显示</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Show All Blocks</td><td>显示全部构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Show Bad Blocks</td><td>显示劣质构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Show Selection Only</td><td>仅显示选中对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Split Blocks</td><td>分割构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/text</td><td>Validate</td><td>检查有效性</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Add a layer of blocks to selected faces...</td><td>在选中的面上添加一层构块…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Add a new set...</td><td>新建集合…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Add blocks
+(or press D to add one)</td><td>添加构块
+（按 D 添加一个）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Add control points
+(press C)</td><td>添加控制点
+（按 C）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Assign group names to faces automatically...
+(or press Control+K)</td><td>自动为面指定组名…
+（或按 Control+K）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Autozone...</td><td>自动划分网格…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Call (CTRL+ALT+C)</td><td>调用 (CTRL+ALT+C)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Center the view on an object</td><td>以指定对象为视图中心</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Console Options</td><td>控制台选项</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Contextual Help (F1)</td><td>上下文帮助（F1）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Copy as Data File</td><td>复制为数据文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Copy current selection to clipboard (CTRL+C)</td><td>将所选内容复制到剪贴板（CTRL+C）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Create a polygon from selected points or edges
+(Control+K)</td><td>由选中的点或边创建多边形
+（Control+K）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Delete the current geometric data set</td><td>删除当前几何数据集</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Delete the current set</td><td>删除当前集合</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Disambiguate to select or hide
+(or Control+Alt+Shift+click; or hover the mouse and press the D key)</td><td>区分重叠对象后选择或隐藏
+（Control+Alt+Shift+单击，或悬停时按 D）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Execute the active page (left-click or CTRL+E) or execute master file(s) (CTRL-left-click or CTRL+M)</td><td>执行活动页（左键或 CTRL+E），或执行主文件（CTRL+左键或 CTRL+M）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Generate from geometry...</td><td>根据几何生成…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Generate zones</td><td>生成单元</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Hide blocks
+(or press Shift+L to hide the selection)</td><td>隐藏构块
+（Shift+L 隐藏所选对象）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Hide by color
+(Shift+click; or hover and press H; or Shift-drag a rectangle to hide a deep range)</td><td>按颜色隐藏
+（Shift+单击，或悬停时按 H，或按住 Shift 拖动矩形以隐藏深层范围）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Hide objects</td><td>隐藏对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Hide the selection (hide &amp; deselect)
+(or press Shift+L)</td><td>隐藏选中对象并取消选择
+（或按 Shift+L）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Highlight groups</td><td>高亮显示组</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Import blocks...</td><td>导入构块…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Import geometric data...</td><td>导入几何数据…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Measure the distance between two points</td><td>测量两点间距</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Point-edge tool</td><td>点与边工具</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Restore (CTRL+ALT+R)</td><td>恢复 (CTRL+ALT+R)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Save (CTRL+S)</td><td>保存 (CTRL+S)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Save As (CTRL+ALT+S)</td><td>另存为 (CTRL+ALT+S)</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Save to file as Data File</td><td>保存为数据文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Save to file as Record</td><td>保存为记录文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Select Remainder</td><td>选择其余对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Select all. (CTRL+A)</td><td>全选（CTRL+A）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Select and move objects</td><td>选择并移动对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Select and move objects
+Select blocks by context menu or press B to convert a face selection to a block selection
+Shift-click for point-to-point movement</td><td>选择并移动对象
+用右键菜单选择构块，或按 B 将面选择转换为构块选择
+按住 Shift 单击可进行点到点移动</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Select by color
+Backspace to deselect all
+Shift = hide; Ctrl = invert selection state; Alt = single object; Shift+Ctrl+Alt = disambiguate</td><td>按颜色选择
+按退格键取消全选
+Shift 隐藏，Ctrl 反选，Alt 选单个对象，Shift+Ctrl+Alt 区分重叠对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show all
+(or press the A key)</td><td>全部显示
+（或按 A）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show all blocks
+(or press the A key)</td><td>显示全部构块
+（或按 A）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show all objects
+(or press the A key)</td><td>显示全部对象
+（或按 A）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show bad blocks</td><td>显示劣质构块</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show detailed information about an object</td><td>显示对象的详细信息</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show only the selected blocks
+(or press Control+Shift+L)</td><td>仅显示选中构块
+（或按 Control+Shift+L）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show only the selected objects
+(or press Control+Shift+L)</td><td>仅显示选中对象
+（或按 Control+Shift+L）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show or hide the control panel (Ctrl+1)</td><td>显示或隐藏控制面板（Ctrl+1）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show or hide the control sets</td><td>显示或隐藏控制集</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show or hide the help</td><td>显示或隐藏帮助</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Show selection only
+(or press Control+Shift+L)</td><td>仅显示选中对象
+（或按 Control+Shift+L）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Split blocks
+(or press T to split one)</td><td>分割构块
+（按 T 分割一个）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/QToolButton/toolTip</td><td>Validate</td><td>检查有效性</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Automatically create blocks in the set (CTRL+&#x27;B&#x27;)</td><td>在集合中自动创建构块（CTRL+B）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Automatically create edges from background geometry</td><td>从背景几何自动创建边</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Autozone...</td><td>自动划分网格…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Blocking tool</td><td>构块工具</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Call</td><td>调用</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Close in editor</td><td>在编辑器中关闭</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Combine selected edges (&#x27;E&#x27;)</td><td>合并选中的边（E）</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Construction view</td><td>构造视图</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Control point tool</td><td>控制点工具</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Create building blocks...</td><td>创建构块…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Delete extrusion</td><td>删除拉伸对象</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Extrude</td><td>拉伸</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Extrusion view</td><td>拉伸视图</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Highlight groups</td><td>高亮显示组</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Import background image...</td><td>导入背景图像…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>New extrusion...</td><td>新建拉伸对象…</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Open in editor</td><td>在编辑器中打开</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Point-edge tool</td><td>点与边工具</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Remove from project</td><td>从工程中移除</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Restore</td><td>恢复</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Select edges by break angle</td><td>按转折角选择边</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Selection tool</td><td>选择工具</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Show Project File in Windows Explorer</td><td>在资源管理器中显示工程文件</td></tr>
+<tr><td>通用界面</td><td>widget/itascaxd::ItascaToolBar/itascaxd::LocalGlobalToolButton/toolTip</td><td>Show in Windows Explorer</td><td>在资源管理器中显示</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>&amp;Account Login:</td><td>登录账号：(&amp;A)</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>&amp;Domain:</td><td>域：(&amp;D)</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>&amp;From Address:</td><td>发件人地址：(&amp;F)</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>&amp;Password:</td><td>密码：(&amp;P)</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>&amp;SMTP Host address:</td><td>SMTP 主机地址：(&amp;S)</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>(if different from Account Login)</td><td>（与登录账号不同时填写）</td></tr>
+<tr><td>邮件设置</td><td>widget/itascaxd::MailTab/QLabel/text</td><td>S&amp;MTP Port:</td><td>SMTP 端口：(&amp;M)</td></tr></tbody></table>
+<script>const g=document.querySelector('#group'),q=document.querySelector('#query');function filter(){let n=0;for(const r of document.querySelectorAll('tbody tr')){r.hidden=Boolean(g.value&&r.cells[0].textContent!==g.value)||!r.textContent.toLowerCase().includes(q.value.toLowerCase());if(!r.hidden)n++}document.querySelector('#count').textContent=n+' 条'}g.onchange=q.oninput=filter;filter()</script></html>

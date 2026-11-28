@@ -1,0 +1,1205 @@
+{
+  "date": "2026-11-25",
+  "version": "v0.1.0-alpha",
+  "host": "FLAC3D 7.00.126 x64",
+  "qt": "5.14.2",
+  "pyside2": "5.11.0",
+  "python_host": "3.6.1",
+  "catalog_rows": 609,
+  "context_count": 96,
+  "staged_snapshots_equal": true,
+  "staged_snapshots": {
+    "loaded": {
+      "cycle": 150,
+      "zones": 2304,
+      "plastic": 2304,
+      "null": 0,
+      "plastic_flags": "50f4810c44d43a3beec8faed37e36b55ad4a32c008f795de22be806ee871da35",
+      "zone_ids": "0f58f2c4bcc77461e65a2d93a67f2cc52caaea2d1d8dcdc36b58d585cc4f787e",
+      "stress": "aa6bf1b4c8ef027f3527e3bda3806e495c54a73590889c16ee1af46686207bec",
+      "displacement": "bed286381aaabca34690d12efe7d3a0cbb9cb44211d66b1fa09dfa95803333e0",
+      "velocity": "c8336906b131864af0acfdc3d95e33a3951b6fdb941537d962382c728dba2404"
+    },
+    "excavated": {
+      "cycle": 250,
+      "zones": 2304,
+      "plastic": 2240,
+      "null": 64,
+      "plastic_flags": "2d34dcc4231bdcf2b07f927915856201ea1150d680f19e77f7a2cfd2278de046",
+      "zone_ids": "0f58f2c4bcc77461e65a2d93a67f2cc52caaea2d1d8dcdc36b58d585cc4f787e",
+      "stress": "4c0a125e7971d9db160b40cb0a24c92629cee0bda34cd4aec0a4fe646b9d1f7c",
+      "displacement": "d34b7890224709470ffb9ed9714b62044aeb2d8a7157dd5e06314aa110e535f6",
+      "velocity": "ae2736bdbc912b1e044d32c57f5b2750100c0a517e717cc205b8d817ddb54ba2"
+    },
+    "continued": {
+      "cycle": 330,
+      "zones": 2304,
+      "plastic": 2240,
+      "null": 64,
+      "plastic_flags": "c3dd4991d1fe28555fbcb6cb2fbf687cdf8b801b47c8efc99d1a3bce6be8ae2e",
+      "zone_ids": "0f58f2c4bcc77461e65a2d93a67f2cc52caaea2d1d8dcdc36b58d585cc4f787e",
+      "stress": "7f261c7a064272357dcdc6f1df2ec3e2d1e3ac7e6e3f44a91fe75aee7804eba3",
+      "displacement": "0766e259d32b61d0ff56a9b7a81daf043551019303d8a0ceb92cb781c0f9720d",
+      "velocity": "509140e4f9bb68fce714c35cd918a2f90bef756b1366b02c41e764c4d97b2d21"
+    },
+    "restored": {
+      "cycle": 250,
+      "zones": 2304,
+      "plastic": 2240,
+      "null": 64,
+      "plastic_flags": "2d34dcc4231bdcf2b07f927915856201ea1150d680f19e77f7a2cfd2278de046",
+      "zone_ids": "0f58f2c4bcc77461e65a2d93a67f2cc52caaea2d1d8dcdc36b58d585cc4f787e",
+      "stress": "4c0a125e7971d9db160b40cb0a24c92629cee0bda34cd4aec0a4fe646b9d1f7c",
+      "displacement": "d34b7890224709470ffb9ed9714b62044aeb2d8a7157dd5e06314aa110e535f6",
+      "velocity": "ae2736bdbc912b1e044d32c57f5b2750100c0a517e717cc205b8d817ddb54ba2"
+    },
+    "replayed": {
+      "cycle": 330,
+      "zones": 2304,
+      "plastic": 2240,
+      "null": 64,
+      "plastic_flags": "c3dd4991d1fe28555fbcb6cb2fbf687cdf8b801b47c8efc99d1a3bce6be8ae2e",
+      "zone_ids": "0f58f2c4bcc77461e65a2d93a67f2cc52caaea2d1d8dcdc36b58d585cc4f787e",
+      "stress": "7f261c7a064272357dcdc6f1df2ec3e2d1e3ac7e6e3f44a91fe75aee7804eba3",
+      "displacement": "0766e259d32b61d0ff56a9b7a81daf043551019303d8a0ceb92cb781c0f9720d",
+      "velocity": "509140e4f9bb68fce714c35cd918a2f90bef756b1366b02c41e764c4d97b2d21"
+    }
+  },
+  "performance": {
+    "performance-baseline": {
+      "solve_150_cycles_ms": {
+        "n": 6,
+        "median_ms": 960.074,
+        "p95_ms": 1148.919,
+        "max_ms": 1148.919
+      },
+      "plot_export_ms": {
+        "n": 4,
+        "median_ms": 101.16,
+        "p95_ms": 229.308,
+        "max_ms": 229.308
+      },
+      "periodic_callbacks": {}
+    },
+    "legacy-scan": {
+      "solve_150_cycles_ms": {
+        "n": 6,
+        "median_ms": 1010.035,
+        "p95_ms": 1145.914,
+        "max_ms": 1145.914
+      },
+      "plot_export_ms": {
+        "n": 4,
+        "median_ms": 100.787,
+        "p95_ms": 350.035,
+        "max_ms": 350.035
+      },
+      "manual_scan_ms": {
+        "n": 25,
+        "median_ms": 7.649,
+        "p95_ms": 10.81,
+        "max_ms": 59.051
+      },
+      "manual_stress_ms": {
+        "n": 25,
+        "median_ms": 28.401,
+        "p95_ms": 31.486,
+        "max_ms": 66.709
+      },
+      "periodic_callbacks": {
+        "setup": {
+          "n": 8,
+          "median_ms": 9.212,
+          "p95_ms": 108.356,
+          "max_ms": 108.356
+        },
+        "solve": {
+          "n": 9,
+          "median_ms": 9.322,
+          "p95_ms": 12.825,
+          "max_ms": 12.825
+        },
+        "plot": {
+          "n": 1,
+          "median_ms": 18.807,
+          "p95_ms": 18.807,
+          "max_ms": 18.807
+        },
+        "idle": {
+          "n": 17,
+          "median_ms": 10.013,
+          "p95_ms": 12.152,
+          "max_ms": 12.152
+        },
+        "hidden_controls": {
+          "n": 17,
+          "median_ms": 30.036,
+          "p95_ms": 34.378,
+          "max_ms": 34.378
+        },
+        "after_close": {
+          "n": 2,
+          "median_ms": 31.487,
+          "p95_ms": 32.062,
+          "max_ms": 32.062
+        }
+      }
+    },
+    "performance-patched": {
+      "solve_150_cycles_ms": {
+        "n": 6,
+        "median_ms": 1008.737,
+        "p95_ms": 1103.974,
+        "max_ms": 1103.974
+      },
+      "plot_export_ms": {
+        "n": 4,
+        "median_ms": 93.345,
+        "p95_ms": 211.705,
+        "max_ms": 211.705
+      },
+      "manual_scan_ms": {
+        "n": 25,
+        "median_ms": 4.058,
+        "p95_ms": 5.922,
+        "max_ms": 51.261
+      },
+      "manual_stress_ms": {
+        "n": 25,
+        "median_ms": 10.406,
+        "p95_ms": 13.336,
+        "max_ms": 13.382
+      },
+      "periodic_callbacks": {
+        "setup": {
+          "n": 1,
+          "median_ms": 6.776,
+          "p95_ms": 6.776,
+          "max_ms": 6.776
+        },
+        "solve": {
+          "n": 6,
+          "median_ms": 6.598,
+          "p95_ms": 41.617,
+          "max_ms": 41.617
+        },
+        "plot": {
+          "n": 1,
+          "median_ms": 8.111,
+          "p95_ms": 8.111,
+          "max_ms": 8.111
+        },
+        "idle": {
+          "n": 16,
+          "median_ms": 7.169,
+          "p95_ms": 9.238,
+          "max_ms": 9.238
+        },
+        "hidden_controls": {
+          "n": 12,
+          "median_ms": 9.804,
+          "p95_ms": 10.861,
+          "max_ms": 10.861
+        },
+        "after_close": {
+          "n": 1,
+          "median_ms": 10.303,
+          "p95_ms": 10.303,
+          "max_ms": 10.303
+        }
+      }
+    }
+  },
+  "display": {
+    "1": {
+      "requested_scale": "1.0",
+      "windows": [
+        {
+          "requested": [
+            1024,
+            768
+          ],
+          "actual": [
+            1024,
+            768
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1366,
+            768
+          ],
+          "actual": [
+            1366,
+            768
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1920,
+            1080
+          ],
+          "actual": [
+            1920,
+            1080
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        }
+      ],
+      "logical_screen": [
+        2160,
+        1440
+      ],
+      "available_screen": [
+        0,
+        0,
+        2160,
+        1368
+      ],
+      "logical_dpi": 144.0,
+      "dpr": 1.0,
+      "dialog_fully_on_screen": true,
+      "dialog_frame": [
+        842,
+        470,
+        1019,
+        697
+      ],
+      "button_centers_on_screen": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dialog_buttons": [
+        [
+          "...",
+          229,
+          21
+        ],
+        [
+          "确定",
+          112,
+          35
+        ],
+        [
+          "取消",
+          112,
+          34
+        ],
+        [
+          "应用(&A)",
+          112,
+          59
+        ]
+      ]
+    },
+    "1.25": {
+      "requested_scale": "1.25",
+      "windows": [
+        {
+          "requested": [
+            1024,
+            768
+          ],
+          "actual": [
+            1024,
+            768
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1366,
+            768
+          ],
+          "actual": [
+            1366,
+            768
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1920,
+            1080
+          ],
+          "actual": [
+            1731,
+            1080
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        }
+      ],
+      "logical_screen": [
+        1728,
+        1152
+      ],
+      "available_screen": [
+        0,
+        0,
+        1728,
+        1094
+      ],
+      "logical_dpi": 144.0,
+      "dpr": 1.25,
+      "dialog_fully_on_screen": false,
+      "dialog_frame": [
+        710,
+        411,
+        1019,
+        684
+      ],
+      "button_centers_on_screen": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dialog_buttons": [
+        [
+          "...",
+          229,
+          21
+        ],
+        [
+          "确定",
+          112,
+          35
+        ],
+        [
+          "取消",
+          112,
+          34
+        ],
+        [
+          "应用(&A)",
+          112,
+          59
+        ]
+      ]
+    },
+    "1.5": {
+      "requested_scale": "1.5",
+      "windows": [
+        {
+          "requested": [
+            1024,
+            768
+          ],
+          "actual": [
+            1024,
+            768
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1366,
+            768
+          ],
+          "actual": [
+            1366,
+            768
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1920,
+            1080
+          ],
+          "actual": [
+            1443,
+            940
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        }
+      ],
+      "logical_screen": [
+        1440,
+        960
+      ],
+      "available_screen": [
+        0,
+        0,
+        1440,
+        912
+      ],
+      "logical_dpi": 144.0,
+      "dpr": 1.5,
+      "observed_by_ms": 1690,
+      "dialog_fully_on_screen": false,
+      "dialog_frame": [
+        479,
+        235,
+        962,
+        678
+      ],
+      "button_centers_on_screen": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dialog_buttons": [
+        [
+          "...",
+          210,
+          21
+        ],
+        [
+          "确定",
+          112,
+          35
+        ],
+        [
+          "取消",
+          112,
+          34
+        ],
+        [
+          "应用(&A)",
+          112,
+          59
+        ]
+      ]
+    },
+    "2": {
+      "requested_scale": "2.0",
+      "windows": [
+        {
+          "requested": [
+            1024,
+            768
+          ],
+          "actual": [
+            1024,
+            705
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1366,
+            768
+          ],
+          "actual": [
+            1082,
+            705
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        },
+        {
+          "requested": [
+            1920,
+            1080
+          ],
+          "actual": [
+            1920,
+            1080
+          ],
+          "bar_width": 712,
+          "visible": [
+            "文件(&F)",
+            "编辑(&E)",
+            "工具(&T)",
+            "布局(&L)",
+            "文档(&D)",
+            "窗格(&P)",
+            "Python(&P)",
+            "帮助(&H)"
+          ],
+          "overflow": true
+        }
+      ],
+      "logical_screen": [
+        1080,
+        720
+      ],
+      "available_screen": [
+        0,
+        0,
+        1080,
+        684
+      ],
+      "logical_dpi": 144.0,
+      "dpr": 2.0,
+      "observed_by_ms": 1698,
+      "dialog_fully_on_screen": false,
+      "dialog_frame": [
+        322,
+        14,
+        759,
+        671
+      ],
+      "button_centers_on_screen": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dialog_buttons": [
+        [
+          "...",
+          204,
+          21
+        ],
+        [
+          "确定",
+          112,
+          35
+        ],
+        [
+          "取消",
+          112,
+          34
+        ],
+        [
+          "应用(&A)",
+          112,
+          59
+        ]
+      ]
+    }
+  },
+  "dialog_churn": {
+    "churn": {
+      "first": [
+        0,
+        0,
+        3100
+      ],
+      "last": [
+        0,
+        0,
+        37180
+      ],
+      "scan_after_close_ms": []
+    },
+    "churn-close-baseline": {
+      "first": [
+        0,
+        0,
+        3099
+      ],
+      "last": [
+        0,
+        0,
+        37179
+      ],
+      "scan_after_close_ms": []
+    },
+    "churn-cancel-baseline": {
+      "first": [
+        0,
+        0,
+        3099
+      ],
+      "last": [
+        0,
+        0,
+        37179
+      ],
+      "scan_after_close_ms": []
+    },
+    "churn-cancel-patched": {
+      "first": [
+        0,
+        0,
+        3105
+      ],
+      "last": [
+        0,
+        0,
+        37180
+      ],
+      "scan_after_close_ms": []
+    },
+    "churn-timed": {
+      "first": [
+        0,
+        0,
+        3100
+      ],
+      "last": [
+        0,
+        0,
+        37180
+      ],
+      "scan_after_close_ms": [
+        [
+          1,
+          49.08
+        ],
+        [
+          10,
+          48.75
+        ],
+        [
+          20,
+          83.17
+        ],
+        [
+          30,
+          119.25
+        ]
+      ]
+    }
+  },
+  "installer": {
+    "scope": "real component copies",
+    "edited_payload_retained_and_retry_succeeded": true,
+    "restore_preserves_extra_keys": true,
+    "recovery_with_missing_component": true,
+    "modified_marker_preserved": true,
+    "same_path_with_spaces": true,
+    "foreign_file_preserved": true,
+    "install_twice": true,
+    "locked_commit_previous_hook_preserved": true,
+    "uninstall_twice": true,
+    "payload_removed": true,
+    "component_sha256_unchanged": {
+      "flac3d700_gui.exe": "a9cb52571cab60f902bacda66ff76bf36d0304260acbc1cecf5c601a1fc3f88c",
+      "Qt5Core.dll": "1e96f5193ab2a2a8dd30c8a887c94fcb56a9346b5a1a2364c3296d153746c464",
+      "Qt5Widgets.dll": "db8c286e95cfc8076f2a7969218ab38949cb948021abe3a6f99b8b93a6d37e56",
+      "python36.dll": "07cac3964cc285a58d5b56b0fa448b4b67b3e565ae1d66216e487a835ef19701",
+      "python36/Lib/site-packages/PySide2/QtCore.pyd": "3ad8f3cb0310a2eb48ba6a97a20e7c04ac172f0f2094753ce305d2cebe7df649",
+      "python36/Lib/site-packages/PySide2/QtWidgets.pyd": "e0d1ee2596443adc73169edb1d49a517ff51da6abb041224dc1d8dc9f5b34629",
+      "python36/Lib/site-packages/PySide2/shiboken2.pyd": "76e3cd12359478e92e441d4039dbc4512961cb142d59a3cd1b0692d69b70e830",
+      "python36/Lib/site-packages/PySide2/__init__.py": "720d2bd4312f1e65529a13749ffbc8d708c0317ee826b5975c8685cc73e7c5e5"
+    }
+  },
+  "installer_ci_fixture": {
+    "scope": "installer-only stand-ins",
+    "edited_payload_retained_and_retry_succeeded": true,
+    "restore_preserves_extra_keys": true,
+    "recovery_with_missing_component": true,
+    "modified_marker_preserved": true,
+    "same_path_with_spaces": true,
+    "foreign_file_preserved": true,
+    "install_twice": true,
+    "locked_commit_previous_hook_preserved": true,
+    "uninstall_twice": true,
+    "payload_removed": true,
+    "component_sha256_unchanged": {
+      "flac3d700_gui.exe": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "Qt5Core.dll": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "Qt5Widgets.dll": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "python36.dll": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "python36/Lib/site-packages/PySide2/QtCore.pyd": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "python36/Lib/site-packages/PySide2/QtWidgets.pyd": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "python36/Lib/site-packages/PySide2/shiboken2.pyd": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "python36/Lib/site-packages/PySide2/__init__.py": "b9a8ea5434b098393a3c8a19753130352e4a218790861fba28905fe0878236ba"
+    }
+  },
+  "rollback": {
+    "english": true,
+    "menu": "&File",
+    "remaining": 0,
+    "persisted": "en",
+    "stock_translator_removed": true
+  },
+  "shutdown": {
+    "about_to_quit": true,
+    "timer_stopped": true,
+    "exit_code": 0
+  },
+  "endurance": {
+    "zones": 76800,
+    "gridpoints": 82369,
+    "samples_seconds_cycle_privateMiB_tracked_widgets": [
+      [
+        3.94,
+        150,
+        2752.57,
+        79,
+        1968
+      ],
+      [
+        8.05,
+        300,
+        2752.57,
+        79,
+        1968
+      ],
+      [
+        12.06,
+        450,
+        2752.57,
+        79,
+        1968
+      ],
+      [
+        16.0,
+        600,
+        2752.57,
+        79,
+        1968
+      ],
+      [
+        20.18,
+        750,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        24.2,
+        900,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        28.22,
+        1050,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        32.29,
+        1200,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        36.34,
+        1350,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        40.32,
+        1500,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        44.31,
+        1650,
+        2752.49,
+        79,
+        1968
+      ],
+      [
+        48.28,
+        1800,
+        2751.18,
+        79,
+        1968
+      ],
+      [
+        52.25,
+        1950,
+        2751.13,
+        79,
+        1968
+      ],
+      [
+        56.19,
+        2100,
+        2751.13,
+        79,
+        1968
+      ],
+      [
+        60.12,
+        2250,
+        2751.13,
+        79,
+        1968
+      ],
+      [
+        63.38,
+        2400,
+        2751.13,
+        79,
+        1968
+      ],
+      [
+        66.33,
+        2550,
+        2793.46,
+        79,
+        1970
+      ],
+      [
+        69.58,
+        2700,
+        2794.47,
+        79,
+        1970
+      ],
+      [
+        72.59,
+        2850,
+        2789.89,
+        79,
+        1970
+      ],
+      [
+        75.66,
+        3000,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        79.09,
+        3150,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        82.48,
+        3300,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        85.9,
+        3450,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        89.36,
+        3600,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        92.98,
+        3750,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        96.53,
+        3900,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        100.1,
+        4050,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        103.55,
+        4200,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        106.89,
+        4350,
+        2768.22,
+        79,
+        1970
+      ],
+      [
+        110.22,
+        4500,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        113.65,
+        4650,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        116.99,
+        4800,
+        2768.18,
+        79,
+        1970
+      ],
+      [
+        120.52,
+        4950,
+        2768.12,
+        79,
+        1970
+      ],
+      [
+        124.68,
+        5100,
+        2768.12,
+        79,
+        1970
+      ],
+      [
+        129.56,
+        5250,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        134.04,
+        5400,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        138.4,
+        5550,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        142.77,
+        5700,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        147.18,
+        5850,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        151.67,
+        6000,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        155.96,
+        6150,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        160.22,
+        6300,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        164.56,
+        6450,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        168.98,
+        6600,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        173.3,
+        6750,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        177.66,
+        6900,
+        2768.19,
+        79,
+        1970
+      ],
+      [
+        181.97,
+        7050,
+        2768.19,
+        79,
+        1970
+      ]
+    ],
+    "callback": {
+      "n": 217,
+      "median_ms": 7.558,
+      "p95_ms": 11.891,
+      "max_ms": 17.999
+    }
+  },
+  "gui": {
+    "mouse_switch": true,
+    "overflow": [
+      true,
+      true
+    ],
+    "english_touched": 0,
+    "residual_translations": [],
+    "options": [
+      "选项",
+      [
+        "...",
+        "确定",
+        "取消",
+        "应用(&A)"
+      ],
+      "PageNames",
+      "General"
+    ],
+    "english_qt_cancel": "Cancel",
+    "qt_cancel": "取消",
+    "unchanged_shortcuts": 16
+  },
+  "build": {
+    "compiler": "Roslyn 4.8.0 (4.800.23.55801)",
+    "development_python": "3.12.10",
+    "framework_mscorlib": "4.8.9332.0",
+    "sha256": {
+      "Install.exe": "fa4aee7ed7fba2637b56fd92c07e04ddc82d5b800b07dca5530ef0bdcf49a579",
+      "Restore-English.exe": "f91616d89878d5cd3d1d0be9d3cb88f96be1b3da5d960efc9b7c30ff364fa141",
+      "Uninstall.exe": "a28add1ad5402fb9caa4f5e096d98a162de736796e02b64ef0c6f83f51befc48"
+    }
+  }
+}

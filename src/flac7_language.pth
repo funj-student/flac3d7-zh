@@ -1,0 +1,1 @@
+import os, sys; os.path.basename(sys.executable).lower() == 'flac3d700_gui.exe' and __import__('flac7_language').start()

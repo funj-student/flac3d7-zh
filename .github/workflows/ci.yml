@@ -1,0 +1,29 @@
+name: Build and audit
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check translation source and build release tools
+        shell: pwsh
+        run: |
+          ./tools/build.ps1
+          ./tools/check-binaries.ps1
+          python tests/installer.py --fixture --output "$env:RUNNER_TEMP/fixture.json"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tools/release.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - name: Repeat build and verify hashes
+        shell: pwsh
+        run: |
+          $previous = Get-Content release/SHA256SUMS.txt -Raw
+          ./tools/build.ps1
+          python tools/release.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ((Get-Content release/SHA256SUMS.txt -Raw) -ne $previous) { throw 'Non-reproducible release' }

@@ -1,0 +1,11 @@
+model new
+model large-strain off
+model deterministic on
+zone create brick size 2 2 2
+zone cmodel assign elastic
+zone property density 2400 bulk 5e8 shear 3e8
+zone group 'Scale' slot 'Name'
+zone gridpoint fix velocity range position-z 0
+model gravity 0 0 -9.81
+model cycle 20
+program call 'measure.py'
